@@ -1,0 +1,74 @@
+.miscellaneous-page { max-width: 56rem; }
+.miscellaneous-page .misc-section { margin: 0; }
+.miscellaneous-page .misc-section + .misc-section { margin-top: 3.5rem; }
+.miscellaneous-page .misc-section h2 { margin: 0 0 1.5rem; padding: 0; border: 0; font-family: var(--editorial-font); font-size: 1.4rem; font-weight: 500; line-height: 1.3; letter-spacing: -0.02em; }
+.miscellaneous-page .running-year__heading h2 { margin-bottom: 0; }
+.miscellaneous-page .running-records { display: block; }
+.miscellaneous-page .running-record { display: grid; grid-template-columns: 8rem 8rem minmax(0, 1fr) 12rem; gap: 1.5rem; align-items: center; padding: 1.25rem 0; border: 0; border-bottom: 1px solid var(--global-border-color); }
+.miscellaneous-page .running-record:first-child { border-top: 1px solid var(--global-border-color); }
+.miscellaneous-page .running-record__distance { margin: 0; font-size: 0.9rem; line-height: 1.5; text-transform: none; letter-spacing: 0; color: var(--global-text-color); }
+.miscellaneous-page .running-record__time { margin: 0; font-size: 1.55rem; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.miscellaneous-page .running-record__event { margin: 0; font-size: 0.8rem; color: var(--global-text-color-light); }
+.miscellaneous-page .running-record__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; border: 0; padding: 0; }
+.miscellaneous-page .running-record__stats dt { font-size: 0.72rem; }
+.miscellaneous-page .running-record__stats dd { font-size: 0.85rem; }
+.miscellaneous-page .recent-race__name { margin-top: 0; font-size: 1.2rem; font-weight: 500; }
+@media (max-width: 850px) {
+  .miscellaneous-page .running-record { grid-template-columns: 8rem 8rem minmax(0, 1fr); gap: 0.75rem 1.5rem; }
+  .miscellaneous-page .running-record__event { grid-column: 1 / 3; grid-row: 2; }
+  .miscellaneous-page .running-record__stats { grid-column: 3; grid-row: 1 / 3; }
+}
+@media (max-width: 540px) {
+  .miscellaneous-page .misc-section + .misc-section { margin-top: 2.75rem; }
+  .miscellaneous-page .running-record { grid-template-columns: minmax(0, 1fr) auto; gap: 0.6rem 1rem; }
+  .miscellaneous-page .running-record__event { grid-column: 1 / -1; grid-row: auto; }
+  .miscellaneous-page .running-record__stats { grid-column: 1 / -1; grid-row: auto; max-width: 16rem; margin-top: 0.35rem; }
+}
+.running-year { margin: 0; }
+.running-year__heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1rem; margin-bottom: 1.3rem; }
+.running-year__heading h2 { margin: 0; }
+.running-year__heading p { margin: 0; font-size: 0.78rem; color: var(--global-text-color-light); }
+.running-year__stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin: 0; }
+.running-year__stats dt { font-size: 0.85rem; font-weight: 400; color: var(--global-text-color-light); margin-bottom: 0.5rem; }
+.running-year__stats dd { margin: 0; font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 500; font-variant-numeric: tabular-nums; line-height: 1.4; }
+.running-year__stats dd span { font-size: 0.8rem; font-weight: 400; }
+@media (max-width: 480px) {
+  .running-year__stats { gap: 1.2rem; grid-template-columns: 1fr; }
+  .running-year__stats > div { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+  .running-year__stats dt { margin: 0; min-height: 0; }
+  .running-year__stats dd { white-space: nowrap; }
+}
+.recent-race { margin-bottom: 0; }
+.recent-race .misc-intro--race { grid-template-columns: 18rem minmax(0, 1fr); align-items: start; gap: 2.5rem; margin-bottom: 2rem; }
+.recent-race .misc-intro__media img { aspect-ratio: 3 / 4; object-fit: cover; }
+.recent-race__name { font-size: 1.22rem; font-weight: 600; line-height: 1.5; margin: 0 0 0.35rem; }
+.recent-race .recent-race__category { margin: 0; font-size: 0.98rem; }
+.recent-race .recent-race__date { margin: 0.4rem 0 1.3rem; font-size: 0.83rem; color: var(--global-text-color-light); }
+.recent-race__stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem 1rem; margin: 0; }
+.recent-race__stats dt { font-size: 0.78rem; font-weight: 400; color: var(--global-text-color-light); margin: 0 0 0.15rem; }
+.recent-race__stats dd { margin: 0; font-size: 1.3rem; font-weight: 500; line-height: 1.4; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.recent-race__stats dd span { font-size: 0.78rem; font-weight: 400; }
+.recent-race__map-heading, .recent-race__chart-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 0.75rem; }
+.recent-race__map-heading h3, .recent-race__elevation figcaption { margin: 0; font-size: 0.98rem; font-weight: 500; }
+.recent-race__elevation figcaption, #recent-race-elevation text { font-family: var(--editorial-font); }
+.recent-race__reset { border: 0; padding: 0.4rem 0; color: var(--global-link-color); background: transparent; font: inherit; font-size: 0.8rem; cursor: pointer; }
+.recent-race__map { width: 100%; height: 25rem; min-height: 300px; border: 1px solid var(--global-border-color); border-radius: 3px; background: var(--global-code-background-color); overflow: hidden; isolation: isolate; z-index: 0; }
+.recent-race__map .recent-race__fallback { display: block; width: 100%; height: 100%; object-fit: contain; }
+.recent-race .leaflet-control a:any-link { color: #292b28 !important; }
+.recent-race .leaflet-control-attribution a:any-link { color: #75401b !important; }
+.recent-race .leaflet-control-attribution { font-size: 10px; color: #333; }
+.recent-race__legend { display: flex; gap: 1.3rem; margin: 0.65rem 0 1.5rem; font-size: 0.78rem; color: var(--global-text-color-light); }
+.recent-race__legend span::before { content: ""; display: inline-block; width: 0.6rem; height: 0.6rem; border: 1px solid var(--global-text-color-light); border-radius: 50%; margin-right: 0.45rem; }
+.recent-race__start-key::before { background: #488b65; }
+.recent-race__finish-key::before { background: #292b28; }
+.recent-race__elevation { margin: 0; }
+.recent-race__chart-heading output { font-size: 0.8rem; color: var(--global-text-color-light); font-variant-numeric: tabular-nums; }
+#recent-race-elevation { display: block; width: 100%; height: 190px; overflow: visible; touch-action: pan-y; cursor: crosshair; }
+@media (max-width: 640px) {
+  .recent-race .misc-intro--race { grid-template-columns: 1fr; gap: 1.5rem; }
+  .recent-race .misc-intro__media { width: 15rem; max-width: 100%; }
+  .recent-race__stats { gap: 1rem 0.5rem; }
+  .recent-race__stats dd { font-size: 1.2rem; }
+  .recent-race__map { height: 23rem; }
+  .recent-race__chart-heading { align-items: center; }
+}
