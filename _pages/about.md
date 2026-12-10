@@ -14,5 +14,15 @@ redirect_from:
 - Combinatorial Commutative Algebra : Toric Rings and SAGBI Bases
 - Grassmannians, Plücker Algebras, Matching Fields, and Toric Degenerations
 
+
+## Other interests
+- Theology: Philosophy of Religion, Analytic Theology, and the Rationality and Coherence of Christian Belief*
+- Running: Endurance Training, Lactate Threshold, Running Economy, and Running Power
+
+
+
+*Having grown up in a Christian family, recently I am interested in philosophy of religion and Christian theology. Particularly questions regarding the rational understanding behind the Christianity faith.
+
 {% include page-quote.html text="I loved every minute of it, however hard it had been" author="Andrew Wiles" %}
+
 
