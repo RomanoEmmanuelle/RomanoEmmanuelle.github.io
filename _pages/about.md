@@ -11,13 +11,14 @@ redirect_from:
 
 ## Current Research interests
 - Commutative Algebra
-- Combinatorial Commutative Algebra : Toric Rings and SAGBI Bases
-- Grassmannians, Plücker Algebras, Matching Fields, and Toric Degenerations
+- Combinatorial Commutative Algebra : Toric Ideals, SAGBI Bases, Grassmanians, Plücker Algebras, Matching Fields, and Toric Degenerations
+
 
 
 ## Other interests
-- Theology*: Philosophy of Religion, Analytic Theology, and the Rationality and Coherence of Christian Belief
-- Running: Endurance Training, Lactate Threshold, Running Economy, and Running Power
+- Theology*:  <a href="https://plato.stanford.edu/entries/philosophy-religion/">Philosophy of Religion</a>, <a href="https://www.saet.ac.uk/Christianity/AnalyticTheology#section2.1">Analytic Theology</a>, and the Rationality and Coherence of Christian Belief
+- Running: Endurance Training, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2769631/pdf/dst-01-0558.pdf">Lactate Threshold</a>, Running Economy, and <a href="https://pubmed.ncbi.nlm.nih.gov/30213646/">Running Power</a>
+
 
 
 
