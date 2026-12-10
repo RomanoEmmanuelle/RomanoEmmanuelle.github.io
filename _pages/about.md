@@ -16,7 +16,7 @@ redirect_from:
 
 
 ## Other interests
-- Theology: Philosophy of Religion, Analytic Theology, and the Rationality and Coherence of Christian Belief*
+- Theology*: Philosophy of Religion, Analytic Theology, and the Rationality and Coherence of Christian Belief
 - Running: Endurance Training, Lactate Threshold, Running Economy, and Running Power
 
 
