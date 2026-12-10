@@ -1,10 +1,11 @@
 document.querySelectorAll('[data-copy-email]').forEach(function (button) {
   button.addEventListener('click', async function () {
+    var japanese = document.documentElement.lang === 'ja';
     try {
       await navigator.clipboard.writeText(button.dataset.copyEmail);
-      window.alert('email copied!');
+      window.alert(japanese ? 'メールアドレスをコピーしました。' : 'email copied!');
     } catch (error) {
-      window.prompt('Copy this email address:', button.dataset.copyEmail);
+      window.prompt(japanese ? 'このメールアドレスをコピーしてください。' : 'Copy this email address:', button.dataset.copyEmail);
     }
   });
 });
