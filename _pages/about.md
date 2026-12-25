@@ -13,25 +13,6 @@ redirect_from:
 - Commutative Algebra
 - Combinatorial Commutative Algebra : Toric Ideals, SAGBI Bases, Grassmanians, Plücker Algebras, Matching Fields, and Toric Degenerations
 
-## Other interests
-
-{% assign philosophy_url = "https://plato.stanford.edu/entries/philosophy-religion/" %}
-{% assign theology_url = "https://www.saet.ac.uk/Christianity/AnalyticTheology#section2.1" %}
-{% assign lactate_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC2769631/pdf/dst-01-0558.pdf" %}
-{% assign power_url = "https://pubmed.ncbi.nlm.nih.gov/30213646/" %}
-
-<ul data-language="en">
-  <li>Theology*: <a href="{{ philosophy_url }}">Philosophy of Religion</a>, <a href="{{ theology_url }}">Analytic Theology</a>, and the Rationality and Coherence of Christian Belief</li>
-  <li>Running: Endurance Training, <a href="{{ lactate_url }}">Lactate Threshold</a>, Running Economy, and <a href="{{ power_url }}">Running Power</a></li>
-</ul>
-<ul data-language="ja" lang="ja" hidden>
-  <li>神学*：<a href="{{ philosophy_url }}">宗教哲学</a>、<a href="{{ theology_url }}">分析神学</a>、キリスト教信仰の合理性と整合性</li>
-  <li>ランニング：持久性トレーニング、<a href="{{ lactate_url }}">乳酸性作業閾値</a>、ランニングエコノミー、<a href="{{ power_url }}">ランニングパワー</a></li>
-</ul>
-
-<p data-language="en">*Having grown up in a Christian family, recently I am interested in philosophy of religion and Christian theology. Particularly questions regarding the rational understanding behind the Christianity faith.</p>
-<p data-language="ja" lang="ja" hidden>*キリスト教徒の家庭で育ち、最近は宗教哲学とキリスト教神学に関心を持つようになりました。特に、キリスト教の信仰を理性の観点からどのように理解できるかという問いに関心があります。</p>
-
 {% include page-quote.html text="I loved every minute of it, however hard it had been" author="Andrew Wiles" %}
 
 
